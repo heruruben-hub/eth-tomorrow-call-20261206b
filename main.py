@@ -8,8 +8,8 @@ THESIS = (
     "volume climaxed while price stopped making new lows, and funding has "
     "reset near zero, so the marginal seller now is spot panic into thin "
     "Sunday books, not cascading liquidations. Shorts opened into a 16% "
-    "down day are the fuel; a reclaim of $1,380 forces covering toward "
-    "the $1,425 breakdown shelf."
+    "down day are the fuel; reclaiming $1,380 forces them to cover "
+    "toward the $1,425 breakdown shelf."
 )
 INVALIDATION = (
     "Wrong if ETH prints an hourly close below $1,240, "
